@@ -1,0 +1,78 @@
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: url('https://s2-techtudo.glbimg.com/ScK0UAPy5FJklXHzTIs7e9J6U3Y=/0x0:1440x750/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2023/Z/P/P25B9kRBqIzZPbD2ixIA/hantaxhanta.webp') no-repeat center center fixed;
+      color:#f0f5f0;
+      background-size: cover;
+      display:flex;align-items:center;justify-content:center;padding:2rem;
+    }
+
+    .container{
+      background: rgba(0,0,0,0.65);
+      padding:2rem;
+      border-radius:16px;
+      box-shadow:0 8px 24px rgba(0,0,0,0.6);
+      max-width:600px;
+      width:100%;
+      text-align:center;
+    }
+
+    .question{
+      font-size:1.4rem;
+      font-weight:600;
+      margin-bottom:1.5rem;
+      line-height:1.4;
+    }
+
+    .buttons{
+      display:flex;
+      gap:1rem;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+
+    .btn{
+      --accent:#9cd64f;
+      background: rgba(255,255,255,0.1);
+      color:var(--accent);
+      border:1px solid rgba(156,214,79,0.3);
+      border-radius:10px;
+      padding:0.75rem 1.25rem;
+      font-weight:600;
+      text-decoration:none;
+      transition:0.2s;
+      cursor:pointer;
+    }
+    .btn.secondary{--accent:#f7d94b;color:#f7d94b;border:1px solid rgba(247,217,75,0.3)}
+
+    .btn:hover{
+      transform:translateY(-3px);
+      background: rgba(255,255,255,0.2);
+    }
+
+    @media(max-width:480px){
+      .question{font-size:1.1rem}
+      .btn{flex:1 1 100%;text-align:center}
+    }
+
+    body#aceito{
+      background: url('https://i.pinimg.com/originals/88/91/1b/88911bc53c61571ddca89fc33aca5ea9.gif') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .obs h6 {
+      margin-top: 1.5rem;
+      font-weight: 400;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .text {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #f0f5f0;
+      text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+    }
